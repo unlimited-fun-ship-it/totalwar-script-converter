@@ -362,6 +362,10 @@ button and shows the result in its status line. `--version` prints the current v
   structural.
 - 1,000,000-iteration cap on `holding_while`.
 
+## License
+
+This project is licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International license (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/) plus a source-availability requirement: anyone who uses or includes this work must keep the same license, software that includes it must stay open source, and nothing may be sold or charged for. See [LICENSE](LICENSE) for the full terms.
+
 ## AI disclosure
 
 This project is AI-generated (assembled by an AI agent, DeepSeek) and has not been
